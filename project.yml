@@ -1,0 +1,32 @@
+name: Robertson
+options:
+  bundleIdPrefix: com.sideling
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+
+targets:
+  Robertson:
+    type: application
+    platform: iOS
+    sources:
+      - path: Robertson
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sideling.robertson
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: Robertson/Info.plist
+      properties:
+        CFBundleDisplayName: Robertson
+        UILaunchScreen: {}
+        UIBackgroundModes:
+          - fetch
+        BGTaskSchedulerPermittedIdentifiers:
+          - com.sideling.robertson.refresh

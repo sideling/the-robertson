@@ -1,0 +1,11 @@
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+build/
+.DS_Store
+
+# Never commit secrets
+*.xcconfig
+.env
